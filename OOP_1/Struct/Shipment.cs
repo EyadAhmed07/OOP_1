@@ -23,7 +23,7 @@ namespace OOP_1.Struct
             Destination = default;
         }
 
-        public Shipment(string trackingCode, string description, double weight, decimal deliveryFee, DeliveryAddress destination) : this()
+        public Shipment(string trackingCode, string description, double weight, decimal deliveryFee, DeliveryAddress destination) 
         {
             TrackingCode = trackingCode;
             Description = description;
