@@ -11,7 +11,7 @@ namespace OOP_1
             #region Question01
             /*
               a) No thing will happen bec, struct is copied by value
-              b) variable will changed bec, class is a value type           
+              b) variable will changed bec, class is a reference type           
             */
             #endregion
 
