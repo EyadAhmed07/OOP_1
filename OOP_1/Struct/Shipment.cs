@@ -96,6 +96,5 @@ namespace OOP_1.Struct
             Console.WriteLine($"Estimated Cost: {EstimatedCost}");
          
         }
-
     }
 }

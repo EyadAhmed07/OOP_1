@@ -21,10 +21,5 @@ namespace OOP_1.Struct
         {
             return ($"{BuildingNumber} {Street}, {City}");
         }
-
-
-
-
-
     }
 }

@@ -14,11 +14,9 @@ namespace OOP_1.Struct
         }
 
 
-
         #region indexers
         public Shipment this[int index]
         {
-
             get
             {
                 if (index < shipment.Length && index >= 0)
@@ -54,10 +52,10 @@ namespace OOP_1.Struct
                 }
 
                 return default;
-
             }
         }
         #endregion
+
 
         #region addShipment Method
         int index = 0;
